@@ -10,7 +10,7 @@ _**Techstack**_ --> Spring Boot, Spring JPA, Postgresql
 
 ***
 
-_**Docker Compose File **_
+DOCKER COMPOSE FILE
 
 ***
 
