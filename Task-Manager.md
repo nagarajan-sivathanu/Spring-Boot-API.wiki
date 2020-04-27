@@ -8,7 +8,12 @@ _**API Details**_
 _**Techstack**_ --> Spring Boot, Spring JPA, Postgresql
 
 
+***
+
 _**Docker Compose File **_
+
+***
+
 version: '3'
 services:
   mypostgres:
